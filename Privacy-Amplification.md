@@ -4,5 +4,5 @@ Privacy amplification is the art of distilling a highly secret key from a partia
 
 The random hash functions used for this purpose are called extractors. The most widely used among the dual universal hash functions is Toeplitz matrix. Considering that the input of privacy amplification is reconciled key and the output is final secret key, we can obtain the final secret key by multiplication of the Toeplitz matrix and the reconciled key. 
 
-![2020-08-25__1_](uploads/a07112e709f4c2651a1b8a62f4ce3c43/2020-08-25__1_.png)
+![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/2020-08-25%20(1).png)
 <br> *P.C. - High-speed Privacy Amplification Scheme Using GMP in Quantum Key Distribution*
