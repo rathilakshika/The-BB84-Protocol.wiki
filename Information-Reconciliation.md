@@ -20,7 +20,7 @@ likelihood, that $`X=Y’`$. If $`C \neq D'`$ or if the hash values do not agree
 be followed by whatever failure-handling facilities are at hand; e.g., Alice and Bob can release their bit values for a post-mortem.
 5) If no failure has been observed, Bob sends Alice a message indicating success which may also include a count of
 the bits in error, i.e. $`|d|`$; this count can be used to update the system’s estimate of the QBER.
-
+![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/ldpc.png)
 <br> *P.C. - Practical Strategies for QKD Key Production*
 #### Belief Propagation Algorithm
 It is an iterative message passing algorithm. The decoding procedure attempts to converge on a valid codeword by iteratively exchanging probablistic updates between variable and check nodes along the edges of the Tanner graph until the parity-check condition is satisfied or the maximum number of iterations is reached.
