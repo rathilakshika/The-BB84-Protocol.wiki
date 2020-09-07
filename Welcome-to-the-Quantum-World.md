@@ -10,11 +10,14 @@ We are implementing [BB84](https://en.wikipedia.org/wiki/BB84) - the first Quant
 ## **BB84 Protocol**
 The BB84 protocol like any other protocol of quantum cryptography is based on two principal phases: a quantum phase via a one-way physical quantum channel and a public phase using an authenticated two-way classic ideal channel. [Here](https://gitlab.com/ShreyaIlindra/quantum-computing/-/wikis/The-Protocol) are the details steps of the protocol.
 
+![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/mermaid-diagram-20200825112236.png)
+
 
 ## **Technology Stack** 
 - Qiskit - a SDK for creating and manipulating Quantum programs
 - IBM Quantum Experience - to simulate on real quantum computers
 - Python Libraries
+
 
 ## **Resources**
 
