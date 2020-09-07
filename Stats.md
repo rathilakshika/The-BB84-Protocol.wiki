@@ -9,4 +9,4 @@ The maximum error rate that can be corrected by this implementation is 1%. The a
 
 ###### A Quantum Circuit that is used in the Protocol 
 
-![2020-07-22](uploads/3628aa08d714bd0160a89bcf0fe65776/2020-07-22.png)
+![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/A_Circuit.png)
