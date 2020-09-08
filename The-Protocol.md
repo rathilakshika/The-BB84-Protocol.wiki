@@ -3,6 +3,7 @@ It is a system of rules known to and followed by the senders and receivers, that
 
 #### The BB84 Protocol
 It is one of the widely used QKD protocol that provides a way to share an unconditionally secure key in the presence of an eavesdropper.
+![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/2020-08-25.png)
 ##### Here is how it Alice and Bob work it out :
 
 -  For a small real-valued parameter $`h\ll1`$, and a large integer $`n\gg1`$, Alice chooses a string
