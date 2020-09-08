@@ -6,10 +6,10 @@ It is one of the widely used QKD protocol that provides a way to share an uncond
 ![](https://github.com/rathilakshika/The-BB84-Protocol/blob/master/Images/2020-08-25.png)
 ##### Here is how it Alice and Bob work it out :
 
--  For a small real-valued parameter $`h\ll1`$, and a large integer $`n\gg1`$, Alice chooses a string
-$`x = x_1, ... ,x_N \in \{0, 1\}^N`$ uniformly at random where $`N = (4+h)n`$. She also chooses a
-basis string $`\theta = \theta _ 1, ..., \theta _ N`$ uniformly at random. She sends to Bob each bit $`x_j`$ by encoding
-it in a quantum state according to the basis $`\theta_j: H^{\theta_j} |x_j\rangle`$.
+-  For a small real-valued parameter h &lt;&lt; 1, and a large integer n &gt; &gt; 1, Alice chooses a string
+x = x<sub>1</sub>, ... , x<sub>N</sub> &isin; {0, 1}<sup>N</sup> uniformly at random where N = (4+h)n. She also chooses a
+basis string &theta = &theta;<sub>1</sub>, ..., &theta;<sub>N</sub> uniformly at random. She sends to Bob each bit x<sub>j</sub> by encoding
+it in a quantum state according to the basis &theta;<sub>j</sub> : H<sup>&theta;<sub>j</sub></sup>|x<sub>j</sub>&rang;.
 -  Bob chooses a basis string $`\tilde{\theta} = \tilde{\theta_1}, ..., \tilde{\theta_N}`$ uniformly at random. He measures qubit $`j`$ in
 the basis $`\tilde{\theta_j}`$ to obtain outcome $`\tilde{x_j}`$. This gives him a string $`\tilde{x} = \tilde{x_1}, ..., \tilde{x_N}`$.
 -  Bob tells Alice over the CAC that he has received and measured all the qubits.
