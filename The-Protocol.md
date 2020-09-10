@@ -10,11 +10,11 @@ It is one of the widely used QKD protocol that provides a way to share an uncond
 x = x<sub>1</sub>, ... , x<sub>N</sub> &isin; {0, 1}<sup>N</sup> uniformly at random where N = (4+h)n. She also chooses a
 basis string &theta = &theta;<sub>1</sub>, ..., &theta;<sub>N</sub> uniformly at random. She sends to Bob each bit x<sub>j</sub> by encoding
 it in a quantum state according to the basis &theta;<sub>j</sub> : H<sup>&theta;<sub>j</sub></sup>|x<sub>j</sub>&rang;.
--  Bob chooses a basis string $`\tilde{\theta} = \tilde{\theta_1}, ..., \tilde{\theta_N}`$ uniformly at random. He measures qubit $`j`$ in
-the basis $`\tilde{\theta_j}`$ to obtain outcome $`\tilde{x_j}`$. This gives him a string $`\tilde{x} = \tilde{x_1}, ..., \tilde{x_N}`$.
+-  Bob chooses a basis string &theta;' = &theta;'<sub>1</sub>, ..., &theta;'<sub>N</sub> uniformly at random. He measures qubit j in
+the basis &theta;'<sub>j</sub> to obtain outcome x'<sub>j</sub>. This gives him a string x' = x'<sub>1</sub>, ..., x'<sub>N</sub>.
 -  Bob tells Alice over the CAC that he has received and measured all the qubits.
--  Alice and Bob tell each other over the CAC their basis strings $`\theta`$ and $`\tilde{\theta}`$ respectively.
-- Alice and Bob discard all rounds $`j`$ in which they didn’t measure in the same basis. Let
+-  Alice and Bob tell each other over the CAC their basis strings &theta; and &theta;' respectively.
+- Alice and Bob discard all rounds j in which they didn’t measure in the same basis. Let
 $`S = \{j|\theta_j = \tilde{\theta_j}\}`$ denote the indices of the rounds in which they measured in the same
 basis. Since Alice and Bob chose $`\theta, \tilde{\theta}`$ at random, for large values of $`n`$, they throw away
 roughly $`N/2 \approx 2n`$ bits.
