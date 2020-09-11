@@ -10,8 +10,8 @@ It is one of the widely used QKD protocol that provides a way to share an uncond
 x = x<sub>1</sub>, ... , x<sub>N</sub> &isin; {0, 1}<sup>N</sup> uniformly at random where N = (4+h)n. She also chooses a
 basis string &theta = &theta;<sub>1</sub>, ..., &theta;<sub>N</sub> uniformly at random. She sends to Bob each bit x<sub>j</sub> by encoding
 it in a quantum state according to the basis &theta;<sub>j</sub> : H<sup>&theta;<sub>j</sub></sup>|x<sub>j</sub>&rang;.
--  Bob chooses a basis string &theta;' = &theta;'<sub>1</sub>, ..., &theta;'<sub>N</sub> uniformly at random. He measures qubit j in
-the basis &theta;'<sub>j</sub> to obtain outcome x'<sub>j</sub>. This gives him a string x' = x'<sub>1</sub>, ..., x'<sub>N</sub>.
+-  Bob chooses a basis string &theta;&#771; = &theta;&#771;<sub>1</sub>, ..., &theta;&#771;<sub>N</sub> uniformly at random. He measures qubit j in
+the basis &theta;&#771;<sub>j</sub> to obtain outcome x&#771;<sub>j</sub>. This gives him a string x&#771; = x&#771;<sub>1</sub>, ..., x&#771;<sub>N</sub>.
 -  Bob tells Alice over the CAC that he has received and measured all the qubits.
 -  Alice and Bob tell each other over the CAC their basis strings &theta; and &theta;&#771; respectively.
 - Alice and Bob discard all rounds j in which they didn’t measure in the same basis. Let
