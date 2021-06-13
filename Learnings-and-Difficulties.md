@@ -3,7 +3,6 @@
 - Getting started with Quantum Computing
 - In choosing a sub-domain
 - Unsure about the language and tools to use
-- Unsure about the language and tools to use
 
 ## Difficulties Faced
 
